@@ -16,12 +16,12 @@ offset_bottom = 8.0
 
 [node name="TextureRect" type="TextureRect" parent="Button"]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 51.0
+offset_bottom = 52.0
 
 [node name="RichTextLabel" type="RichTextLabel" parent="Button/TextureRect"]
 layout_mode = 0
 offset_right = 51.0
 offset_bottom = 51.0
-theme_override_font_sizes/normal_font_size = 40
+theme_override_font_sizes/normal_font_size = 35
 text = "w"

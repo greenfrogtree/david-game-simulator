@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://rs21d73lugk3"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button" type="Button" parent="."]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="TextureRect" type="TextureRect" parent="Button"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Button/TextureRect"]
+layout_mode = 0
+offset_right = 51.0
+offset_bottom = 51.0
+theme_override_font_sizes/normal_font_size = 40
+text = "w"
